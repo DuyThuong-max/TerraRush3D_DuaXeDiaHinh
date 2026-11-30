@@ -1,0 +1,21 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+
+# Unity DoNotShip debug folders
+/*_BurstDebugInformation_DoNotShip/
+/Build/*_BurstDebugInformation_DoNotShip/
+/*_BackUpThisFolder_ButDontShipItWithYourGame/
+/Build/*_BackUpThisFolder_ButDontShipItWithYourGame/
+
+# IDE & build logs
+/.vs/
+/.vsconfig
+/*.csproj
+/*.sln
+/*.slnx
+/unity_build*.log
